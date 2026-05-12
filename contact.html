@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | GreenTech Solutions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <nav class="navbar" aria-label="Main navigation">
+    <a class="logo" href="index.html">GreenTech Solutions</a>
+    <button class="menu-button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="products.html">Products/Services</a></li>
+      <li><a href="blog.html">Blog/Resources</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="final.html">Final</a></li>
+    </ul>
+    <button class="contrast-toggle" type="button">High Contrast</button>
+  </nav>
+</header>
+
+<main id="main-content">
+
+<section class="section">
+  <h1>Contact GreenTech Solutions</h1>
+  <p>Email: info@greentechsolutions.example</p>
+  <p>Phone: (575) 555-0126</p>
+  <p>Address: 100 Eco Park Drive, Las Cruces, NM 88001</p>
+</section>
+
+<section class="section">
+  <h2>Send Us a Message</h2>
+  <form id="contactForm" novalidate>
+    <div>
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required>
+    </div>
+    <div>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+    </div>
+    <div>
+      <label for="topic">Topic</label>
+      <select id="topic" name="topic">
+        <option>Product Information</option>
+        <option>Newsletter Signup</option>
+        <option>General Question</option>
+      </select>
+    </div>
+    <div>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required></textarea>
+    </div>
+    <button class="button" type="submit">Submit</button>
+    <p id="formMessage" aria-live="polite"></p>
+  </form>
+</section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 GreenTech Solutions. Designed for the ICT final project.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

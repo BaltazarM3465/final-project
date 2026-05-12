@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title">
+<title id="title">Smart Recycling</title>
+<rect width="900" height="520" fill="#e6f3e6"/>
+<circle cx="180" cy="130" r="70" fill="#3c7d50" opacity="0.25"/>
+<circle cx="760" cy="390" r="95" fill="#3c7d50" opacity="0.18"/>
+<path d="M180 355 C310 220, 455 455, 720 190" stroke="#3c7d50" stroke-width="18" fill="none" stroke-linecap="round"/>
+<path d="M330 270 L380 220 L430 270 L380 320 Z" fill="#3c7d50" opacity="0.8"/>
+<text x="450" y="95" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" fill="#3c7d50" font-weight="700">Smart Recycling</text>
+<text x="450" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#3c7d50">Eco-friendly technology for a cleaner future</text>
+</svg>
